@@ -1,0 +1,10 @@
+<group name="windows,sysmon,soc_lab,">
+  <rule id="100101" level="5">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image" type="pcre2">(?i)\\whoami\.exe$</field>
+    <description>SOC LAB: Whoami process execution detected</description>
+    <mitre>
+      <id>T1033</id>
+    </mitre>
+  </rule>
+</group>
